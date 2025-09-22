@@ -1,0 +1,22 @@
+{
+  "name": "its",
+  "version": "1.0.0",
+  "main": "canonicalInterchainToken.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "dotenv": "^16.3.1",
+    "hardhat": "^2.18.1"
+  },
+  "dependencies": {
+    "@axelar-network/axelarjs-sdk": "^0.17.7",
+    "@nomicfoundation/hardhat-toolbox": "^2.0.2",
+    "crypto": "^1.0.1",
+    "ethers": "^5.8.0"
+  }
+}
